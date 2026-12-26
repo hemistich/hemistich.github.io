@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tong Wang | Department of Automation, USTC</title>
+  <meta name="description" content="Tong Wang is a master’s student in the Department of Automation at the University of Science and Technology of China (USTC). Research in time series forecasting.">
+  <style>
+    :root { color-scheme:light; --ink:#132845; --muted:#50657e; --blue:#144faa; --rule:#ccd8e3 }
+    * { box-sizing:border-box }
+    body { margin:0; background:#fafbf9; color:var(--ink); font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
+    main { width:min(89%,940px); margin:clamp(32px,9vh,105px) auto }
+    header,footer { display:flex; align-items:center; justify-content:space-between; gap:16px; border-top:1px solid var(--rule); color:var(--muted); font-size:14px; padding:17px 0 }
+    header { border-top:2px solid var(--ink) }
+    .mark { font:italic bold 24px Georgia,serif; color:var(--ink); letter-spacing:-.06em }
+    a { color:var(--blue); text-decoration-thickness:1px; text-underline-offset:.25em; overflow-wrap:anywhere }
+    a:hover { color:var(--ink) }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:5px }
+    .intro { display:grid; grid-template-columns: 3fr 2fr; gap:1rem; align-items:center; padding:clamp(38px,8vh,84px) 0 }
+    h1 { margin:0 0 18px; font:normal clamp(54px,7vw,84px)/1.04 Georgia,"Times New Roman",serif; letter-spacing:-.045em }
+    p { margin:0 }
+    .wave { width:100%; display:block }
+    .role { font-weight:600; font-size:20px; margin-bottom:.2em }
+    .school { color:var(--muted) }
+    section { border-top:1px solid var(--rule); display:grid; grid-template-columns:25% 1fr; align-items:baseline; gap:.6rem; padding:28px 0 }
+    h2 { margin:0; color:var(--muted); font-size:13px; font-weight:600; letter-spacing:.09em; text-transform:uppercase }
+    footer { font-size:13px; flex-wrap:wrap }
+    @media(max-width:690px) {
+      main { width:87% }
+      .intro { display:block; position:relative; padding:60px 0 38px }
+      .wave { position:absolute; width:110px; top:-10px; right:0; opacity:.8 }
+      section { grid-template-columns:1fr; padding:22px 0 }
+      body { font-size:16px }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="mark" aria-hidden="true">TW</span>
+      <a href="https://github.com/hemistich">GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+    <div class="intro">
+      <div>
+        <h1>Tong Wang</h1>
+        <p class="role">Master’s Student</p>
+        <p class="school"><a href="https://en.auto.ustc.edu.cn/main.htm">Department of Automation</a><br>University of Science and Technology of China (USTC)</p>
+      </div>
+      <svg class="wave" viewBox="0 0 352 216" fill="none" aria-hidden="true">
+        <defs>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="8" cy="8" r="1.15" fill="#cedae7"/>
+          </pattern>
+          <linearGradient id="fan">
+            <stop stop-color="#2f73c9" stop-opacity=".24"/>
+            <stop offset="1" stop-color="#2f73c9" stop-opacity=".06"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#dots)" d="M0 0h352v216H0z"/>
+        <path fill="url(#fan)" d="M216 104C234 100 236 28 260 38S291 58 307 30L344 4V122Q321 124 307 140C283 161 278 100 257 114S231 143 216 104Z"/>
+        <path fill="url(#fan)" d="M216 104C232 107 238 49 258 57S286 94 305 59Q322 33 344 34V92Q321 94 307 116C288 139 278 80 259 94S232 132 216 104Z"/>
+        <g stroke="#1855a3" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 157Q19 167 29 143T48 131T69 151C84 135 82 85 97 92S117 156 134 128S146 107 155 112C169 109 173 51 185 63S201 119 216 104"/>
+          <path stroke-dasharray="5 6" d="M216 104C233 98 237 60 258 76S284 120 305 89Q320 63 344 63"/>
+          <circle cx="216" cy="104" r="5" fill="#1855a3" stroke="#fafbf9"/>
+        </g>
+      </svg>
+    </div>
+    <section>
+      <h2>Research</h2>
+      <p>My research focuses on time series forecasting.</p>
+    </section>
+    <section>
+      <h2>Email</h2>
+      <p><a href="mailto:wt128287@mail.ustc.edu.cn">wt128287@mail.ustc.edu.cn</a></p>
+    </section>
+    <footer>
+      <span>© Tong Wang</span>
+      <span lang="zh-Hans">中国科学技术大学自动化系</span>
+    </footer>
+  </main>
+</body>
+</html>
